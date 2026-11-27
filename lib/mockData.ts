@@ -114,10 +114,7 @@ export const MOCK_LIVE_METRICS: Record<string, LiveRefreshMetrics> = {
     search_interest: 88,
     social_mentions: 432000,
     as_of: new Date().toISOString(),
-    trailer_title: 'Cyberpulse 2099 — Official Final Trailer [HD]',
-    trailer_thumbnail: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=600&auto=format&fit=crop',
-    youtube_video_id: 'dQw4w9WgXcQ',
-    source: 'TMDB + YouTube Data API',
+    source: 'TMDB',
     is_demo: true,
   }
 };
@@ -303,7 +300,7 @@ export const MOCK_MODEL_INSIGHTS: ModelInsightsData = {
   roc_auc: 0.948,
   feature_importance: [
     { feature: 'Director Historical Completion ROI', importance: 0.28, category: 'Talent' },
-    { feature: '7-Day Trailer Velocity (YouTube)', importance: 0.22, category: 'Audience' },
+    { feature: '7-Day Audience Velocity & Search', importance: 0.22, category: 'Audience' },
     { feature: 'Genre Fit Index (Sci-Fi/Action)', importance: 0.18, category: 'Historical' },
     { feature: 'Social Sentiment Index', importance: 0.14, category: 'Audience' },
     { feature: 'Production Budget Ratio', importance: 0.11, category: 'Financial' },
@@ -311,7 +308,7 @@ export const MOCK_MODEL_INSIGHTS: ModelInsightsData = {
   ],
   shap_summary: [
     { feature: 'Director Track Record (>= 8.0 avg)', impact: 0.34, direction: 'positive' },
-    { feature: 'Trailer Views (> 10M in week 1)', impact: 0.28, direction: 'positive' },
+    { feature: 'High Search Interest (> 80 index)', impact: 0.28, direction: 'positive' },
     { feature: 'Social Sentiment (> 75% positive)', impact: 0.21, direction: 'positive' },
     { feature: 'High Acquisition Cost (> $60M)', impact: -0.19, direction: 'negative' },
     { feature: 'Long Runtime (> 150 mins)', impact: -0.08, direction: 'negative' },
