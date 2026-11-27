@@ -1,7 +1,7 @@
 # CineScope — Progress & Architecture Summary
 
 ## 1. Project Overview & Deliverables
-CineScope is a production-quality, Netflix-inspired dark UI web frontend built for evaluating movie acquisition decisions using Machine Learning models, TMDB metadata, and YouTube engagement metrics.
+CineScope is a production-quality, Netflix-inspired dark UI web frontend built for evaluating movie acquisition decisions using Machine Learning models, TMDB metadata, and social engagement metrics.
 
 ### Key Stack Choices:
 - **Framework**: Next.js 14+ (App Router) & TypeScript
@@ -23,7 +23,7 @@ CineScope is a production-quality, Netflix-inspired dark UI web frontend built f
 2. **` /analyze ` (Acquisition Analyzer)**
    - Live TMDB Search Box auto-populating title, poster, director, budget, runtime, and release date.
    - Pre-Release vs Post-Release Mode Toggle (revealing opening weekend collections, critic/audience ratings, review counts).
-   - "Pull Live Data" button fetching live YouTube trailer views, search interest index, and social mention counts with timestamp badges.
+   - "Pull Live Data" button fetching live search interest index and social mention counts with timestamp badges.
    - Form submission triggering predictions and navigating to `/result/[id]`.
 
 3. **` /result/[id] ` (Prediction Result Dashboard)**
@@ -61,7 +61,6 @@ Create a `.env.local` file (excluded from git via `.gitignore`) containing:
 
 ```env
 TMDB_API_KEY=
-YOUTUBE_API_KEY=AIzaSyC8qe4eb12JN4T3G93BbpiYGEUPuMHfZO8
 NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
 NEXT_PUBLIC_FORCE_MOCK=false
 ```
