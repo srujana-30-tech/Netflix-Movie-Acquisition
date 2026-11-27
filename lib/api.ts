@@ -85,7 +85,7 @@ export const api = {
   },
 
   /**
-   * Fetch Live Refresh Trailer & Social Metrics
+   * Fetch Live Refresh Social Metrics
    */
   async getLiveRefresh(queryOrId: string): Promise<ApiResponse<LiveRefreshMetrics>> {
     if (FORCE_MOCK) {
@@ -94,7 +94,7 @@ export const api = {
     }
     try {
       const res = await apiClient.get<LiveRefreshMetrics>(`/live/refresh/${encodeURIComponent(queryOrId)}`);
-      return { data: res.data, isMock: false, sourceLabel: 'YouTube Data API' };
+      return { data: res.data, isMock: false, sourceLabel: 'Live TMDB' };
     } catch (err) {
       console.warn(`FastAPI /live/refresh/${queryOrId} offline. Falling back to Mock Metrics.`, err);
       const mock = MOCK_LIVE_METRICS[queryOrId] || MOCK_LIVE_METRICS.default;
