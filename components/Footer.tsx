@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Film, AlertTriangle, ShieldCheck, Database, Youtube } from 'lucide-react';
+import { Film, AlertTriangle, ShieldCheck, Database } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -57,10 +57,6 @@ export const Footer: React.FC = () => {
               <div className="flex items-center gap-2 text-gray-300">
                 <Database className="w-3.5 h-3.5 text-cyan-400" />
                 <span>TMDB API v3</span>
-              </div>
-              <div className="flex items-center gap-2 text-gray-300">
-                <Youtube className="w-3.5 h-3.5 text-rose-400" />
-                <span>YouTube Data API v3</span>
               </div>
               <div className="flex items-center gap-2 text-gray-300">
                 <ShieldCheck className="w-3.5 h-3.5 text-indigo-400" />
