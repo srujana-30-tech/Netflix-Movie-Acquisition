@@ -24,10 +24,7 @@ export interface LiveRefreshMetrics {
   search_interest: number; // 0-100 index
   social_mentions: number;
   as_of: string; // Timestamp
-  trailer_title?: string;
-  trailer_thumbnail?: string;
-  youtube_video_id?: string;
-  source: 'TMDB + YouTube Data API' | 'Demo Data' | 'TMDB';
+  source: 'TMDB' | 'Demo Data';
   is_demo?: boolean;
 }
 
