@@ -3,7 +3,7 @@
 import React, { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { motion } from 'framer-motion';
-import { Search, RefreshCw, Sparkles, Film, CheckCircle2, AlertCircle, ArrowRight, Database, Youtube } from 'lucide-react';
+import { Search, RefreshCw, Sparkles, Film, CheckCircle2, AlertCircle, ArrowRight, Database } from 'lucide-react';
 import { api } from '@/lib/api';
 import { Movie, AnalyzeFormInput, LiveRefreshMetrics } from '@/lib/types';
 import { useAppStore } from '@/lib/store';
@@ -129,7 +129,7 @@ function AnalyzeContent() {
               Movie Acquisition Analyzer
             </h1>
             <p className="text-xs sm:text-sm text-gray-400">
-              Auto-fill metadata from TMDB, pull YouTube trailer metrics, and run CineScope ML models.
+              Auto-fill metadata from TMDB, pull social & search metrics, and run CineScope ML models.
             </p>
           </div>
         </div>
@@ -229,10 +229,10 @@ function AnalyzeContent() {
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <Sparkles className="w-4 h-4 text-indigo-400" />
-              <h4 className="font-bold text-white text-sm">Pull Live Social & Trailer Metrics</h4>
+              <h4 className="font-bold text-white text-sm">Pull Live Social & Search Metrics</h4>
             </div>
             <p className="text-xs text-gray-400">
-              Fetch live YouTube trailer views, search trends, and social mention velocity for {analyzeForm.title}.
+              Fetch live search trends and social mention velocity for {analyzeForm.title}.
             </p>
           </div>
 
@@ -243,7 +243,7 @@ function AnalyzeContent() {
               disabled={isRefreshingLive}
               className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs shadow-indigo-glow transition-all flex items-center gap-2"
             >
-              {isRefreshingLive ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Youtube className="w-4 h-4 text-rose-400" />}
+              {isRefreshingLive ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Sparkles className="w-4 h-4 text-cyan-300" />}
               <span>Pull Live Data</span>
             </button>
 
