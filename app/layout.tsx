@@ -5,7 +5,7 @@ import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'CineScope — Netflix-Style Content Acquisition Dashboard',
-  description: 'Production-quality predictive movie acquisition platform utilizing machine learning, live TMDB metadata, YouTube engagement signals, and audience sentiment analysis.',
+  description: 'Production-quality predictive movie acquisition platform utilizing machine learning, live TMDB metadata, audience sentiment analysis, and social engagement signals.',
   keywords: ['Movie Acquisition', 'Content Analytics', 'Data Science', 'Machine Learning', 'TMDB', 'Streaming Fit', 'CineScope'],
   openGraph: {
     title: 'CineScope — Content Acquisition Intelligence',
